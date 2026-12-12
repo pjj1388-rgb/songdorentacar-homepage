@@ -29,7 +29,7 @@ export default function EmergencySection() {
             <p className="mt-2 text-gray-400">
               보험사 사고접수부터 차량 배차까지
               <br />
-              한솔네트웍스 송도지점이 빠르게 도와드립니다.
+              한솔네트웍스 인천지점이 빠르게 도와드립니다.
             </p>
 
           </div>

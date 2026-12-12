@@ -15,7 +15,7 @@ export default function CTASection() {
         </h2>
 
         <p className="mt-6 text-2xl font-semibold text-black">
-          한솔네트웍스 송도지점이
+          한솔네트웍스 인천지점이
           <br />
           24시간 신속하게 배차해드립니다.
         </p>

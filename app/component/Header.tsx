@@ -31,7 +31,7 @@ export default function Header() {
           </p>
 
           <p className="mt-1 text-xl font-bold text-yellow-400 tracking-wide">
-            송도지점
+            인천지점
           </p>
         </a>
 
@@ -74,6 +74,14 @@ export default function Header() {
             className="transition hover:text-yellow-400"
           >
             블로그
+            <a
+  href="https://www.daangn.com/kr/local-profile/so46fy4cm3qr/?referrer=share"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hover:text-yellow-400 transition"
+>
+  🥕 당근마켓
+</a>
           </a>
 
         </nav>

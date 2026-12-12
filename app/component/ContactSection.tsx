@@ -25,11 +25,11 @@ export default function ContactSection() {
 
           <h2 className="mt-4 text-5xl font-black text-white">
             한솔네트웍스
-            <span className="text-yellow-400"> 송도지점</span>
+            <span className="text-yellow-400"> 24시 상담</span>
           </h2>
 
           <p className="mt-5 text-lg text-gray-400">
-            사고대차 · 단기렌트 전문업체
+            인천 전 지역 사고대차 · 보험대차 · 단기렌트 전문
           </p>
 
         </div>
@@ -49,7 +49,7 @@ export default function ContactSection() {
                 <div>
 
                   <p className="text-sm text-gray-400">
-                    전화문의
+                    사고대차 상담 및 배차 문의
                   </p>
 
                   <h3 className="mt-1 text-3xl font-black text-white">
@@ -67,11 +67,11 @@ export default function ContactSection() {
                 <div>
 
                   <p className="text-sm text-gray-400">
-                    위치
+                    서비스 가능 지역
                   </p>
 
                   <h3 className="mt-1 text-xl font-bold text-white">
-                    인천광역시 연수구
+                    인천 전 지역
                   </h3>
 
                 </div>
@@ -89,7 +89,7 @@ export default function ContactSection() {
                   </p>
 
                   <h3 className="mt-1 text-xl font-bold text-white">
-                    24시간 상담 가능
+                    365일 24시간 사고대차 상담
                   </h3>
 
                 </div>
@@ -104,7 +104,7 @@ export default function ContactSection() {
                 href="tel:01022213110"
                 className="rounded-full bg-yellow-400 px-8 py-4 font-bold text-black transition hover:scale-105"
               >
-                전화상담
+                사고대차 전화상담
               </a>
 
               <a
@@ -113,7 +113,7 @@ export default function ContactSection() {
                 rel="noopener noreferrer"
                 className="rounded-full border border-yellow-400 px-8 py-4 font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black"
               >
-                블로그
+                사고대차 실제 사례
               </a>
 
             </div>
@@ -127,22 +127,22 @@ export default function ContactSection() {
             <div className="rounded-2xl bg-[#181818] p-7">
               <CarFront className="text-yellow-400" />
               <h3 className="mt-4 text-2xl font-bold text-white">
-                사고대차
+                인천 사고대차 전문
               </h3>
               <p className="mt-3 text-gray-400">
-                보험사 사고접수부터 차량 배차까지
-                빠르게 진행합니다.
+                사고현장 출동부터 보험대차, 렌터카 배차,
+                사고수리 지원까지 원스톱으로 진행합니다.
               </p>
             </div>
 
             <div className="rounded-2xl bg-[#181818] p-7">
               <Truck className="text-yellow-400" />
               <h3 className="mt-4 text-2xl font-bold text-white">
-                무료 딜리버리
+                인천 전 지역 무료 딜리버리
               </h3>
               <p className="mt-3 text-gray-400">
-                고객님 계신 곳까지
-                차량을 전달해드립니다.
+                고객님이 계신 곳까지 렌터카를 배차하고
+                수리 완료 후 차량 회수를 지원합니다.
               </p>
             </div>
 
@@ -152,8 +152,8 @@ export default function ContactSection() {
                 100% 금연차량
               </h3>
               <p className="mt-3 text-gray-400">
-                신차급 컨디션으로
-                항상 깨끗하게 관리합니다.
+                국산차부터 프리미엄 수입차까지
+                신차급 컨디션으로 깨끗하게 관리합니다.
               </p>
             </div>
 

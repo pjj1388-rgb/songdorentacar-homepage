@@ -1,4 +1,3 @@
-import FadeIn from "./FadeIn";
 export default function ReviewSection() {
   const reviews = [
     {
@@ -19,11 +18,10 @@ export default function ReviewSection() {
     <section
       id="review"
       className="bg-gradient-to-b from-[#101010] to-black py-28"
-    ><FadeIn>
-      <div className="max-w-7xl mx-auto px-6">
-
+    >
+      <div className="mx-auto max-w-7xl px-6">
         <div className="text-center">
-          <span className="text-yellow-400 tracking-[6px] text-sm">
+          <span className="text-sm tracking-[6px] text-yellow-400">
             CUSTOMER REVIEW
           </span>
 
@@ -40,23 +38,23 @@ export default function ReviewSection() {
           {reviews.map((review, index) => (
             <div
               key={index}
-              className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl p-8 transition-all duration-300 hover:-translate-y-3 hover:border-yellow-400/50 hover:shadow-2xl hover:shadow-yellow-500/10"
+              className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-3 hover:border-yellow-400/50 hover:shadow-2xl hover:shadow-yellow-500/10"
             >
-              <div className="text-yellow-400 text-2xl">
+              <div className="text-2xl text-yellow-400">
                 ★★★★★
               </div>
 
-              <p className="mt-6 text-gray-300 leading-8">
+              <p className="mt-6 leading-8 text-gray-300">
                 "{review.text}"
               </p>
 
               <div className="mt-8 flex items-center gap-3">
-                <div className="h-12 w-12 rounded-full bg-yellow-400 text-black font-bold flex items-center justify-center">
-                  {review.name.substring(0,1)}
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-yellow-400 font-bold text-black">
+                  {review.name.substring(0, 1)}
                 </div>
 
                 <div>
-                  <div className="text-white font-semibold">
+                  <div className="font-semibold text-white">
                     {review.name}
                   </div>
 
@@ -68,9 +66,7 @@ export default function ReviewSection() {
             </div>
           ))}
         </div>
-
       </div>
-      </FadeIn>
     </section>
   );
 }

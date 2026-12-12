@@ -9,24 +9,20 @@ export default function Hero() {
     <section className="relative h-screen min-h-[760px] overflow-hidden z-0">
 
       {/* Background */}
-<Image
-  src="/cars/grandeur.jpg"
-  alt="디 올 뉴 그랜저"
-  fill
-  priority
-  className="object-cover object-center scale-105"
-/>
+      <Image
+        src="/cars/grandeur.jpg"
+        alt="한솔네트웍스 인천 사고대차 렌터카 디 올 뉴 그랜저"
+        fill
+        priority
+        className="object-cover object-center scale-105"
+      />
 
-{/* Overlay */}
-<div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40" />
-
-
-
-  
+      {/* Overlay */}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40" />
 
       {/* Gold Blur */}
-     <div className="pointer-events-none absolute -left-32 top-40 h-80 w-80 rounded-full bg-yellow-500/10 blur-[140px]" />
-     <div className="pointer-events-none absolute right-0 bottom-0 h-96 w-96 rounded-full bg-yellow-400/10 blur-[180px]" />
+      <div className="pointer-events-none absolute -left-32 top-40 h-80 w-80 rounded-full bg-yellow-500/10 blur-[140px]" />
+      <div className="pointer-events-none absolute right-0 bottom-0 h-96 w-96 rounded-full bg-yellow-400/10 blur-[180px]" />
 
       <div className="relative z-20 flex h-full items-center">
         <div className="mx-auto w-full max-w-7xl px-6">
@@ -44,7 +40,7 @@ export default function Hero() {
               transition={{ delay: .2 }}
               className="text-yellow-400 text-sm font-bold uppercase"
             >
-              Premium Rental Service
+              한솔네트웍스 · HANSOL NETWORKS
             </motion.p>
 
             <motion.h1
@@ -53,10 +49,10 @@ export default function Hero() {
               transition={{ delay: .3 }}
               className="mt-6 text-white font-black leading-tight text-5xl md:text-7xl"
             >
-              한솔네트웍스
+              인천사고대차
               <br />
               <span className="text-yellow-400">
-                송도지점
+                24시 전문
               </span>
             </motion.h1>
 
@@ -66,14 +62,15 @@ export default function Hero() {
               transition={{ delay: .5 }}
               className="mt-8 text-lg leading-8 text-gray-200 md:text-xl"
             >
-              사고대차와 단기렌트를
-              <span className="font-bold text-white">
-                {" "}하나의 프리미엄 서비스
-              </span>
-              로 제공합니다.
+              사고현장 출동부터 보험대차, 사고수리 지원까지
               <br />
-              신차급 차량과 신속한 상담으로
-              고객님의 이동이 멈추지 않도록 함께합니다.
+              <span className="font-bold text-white">
+                한 번의 전화로 원스톱 사고처리.
+              </span>
+              <br />
+              인천 전 지역 신속 배차 및 딜리버리 서비스.
+              <br />
+              신차급 차량으로 고객님의 일상을 함께합니다.
             </motion.p>
 
             <motion.div
@@ -85,12 +82,12 @@ export default function Hero() {
 
               <div className="flex items-center gap-2 rounded-full border border-yellow-400/40 bg-yellow-500/10 px-5 py-3 text-white">
                 <ShieldCheck className="h-5 w-5 text-yellow-400" />
-                사고대차 전문
+                인천 전 지역 사고대차
               </div>
 
               <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-white">
                 <CarFront className="h-5 w-5 text-yellow-400" />
-                단기렌트
+                인천 단기렌트
               </div>
 
               <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-white">
@@ -106,8 +103,8 @@ export default function Hero() {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0,y:20 }}
-              animate={{ opacity: 1,y:0 }}
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
               transition={{ delay: .9 }}
               className="mt-12 flex flex-wrap gap-5"
             >
@@ -124,11 +121,12 @@ export default function Hero() {
                 className="flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-8 py-4 font-semibold text-white backdrop-blur hover:bg-white hover:text-black transition"
               >
                 <Phone className="h-5 w-5" />
-                010-2221-3110
+                24시 상담 010-2221-3110
               </a>
 
             </motion.div>
-                        <motion.div
+
+            <motion.div
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.1 }}
@@ -137,7 +135,7 @@ export default function Hero() {
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
                 <p className="text-3xl font-black text-yellow-400">24H</p>
                 <p className="mt-2 text-sm text-gray-300">
-                  연중무휴 상담
+                  연중무휴 사고대차 상담
                 </p>
               </div>
 
@@ -158,7 +156,7 @@ export default function Hero() {
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
                 <p className="text-3xl font-black text-yellow-400">365</p>
                 <p className="mt-2 text-sm text-gray-300">
-                  사고대차 · 단기렌트
+                  인천 전 지역 배차
                 </p>
               </div>
             </motion.div>

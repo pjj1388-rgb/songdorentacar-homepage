@@ -9,15 +9,15 @@ const stats = [
   },
   {
     number: "24H",
-    title: "사고대차 접수",
+    title: "24시간 사고대차 접수",
   },
   {
     number: "365",
-    title: "연중무휴 상담 배차",
+    title: "인천 전 지역 연중무휴 배차",
   },
   {
     number: "100%",
-    title: "전 금연 차량",
+    title: "전 차량 금연 운영",
   },
 ];
 
@@ -31,11 +31,11 @@ export default function StatisticsSection() {
           </p>
 
           <h2 className="mt-4 text-5xl font-black text-white">
-            한솔네트웍스 송도지점
+            인천사고대차 전문 한솔네트웍스
           </h2>
 
           <p className="mt-5 text-gray-400 text-lg">
-            고객이 선택하는 이유를 숫자로 보여드립니다.
+            인천 전 지역에서 고객과 함께하는 신뢰의 렌터카 서비스.
           </p>
         </div>
 

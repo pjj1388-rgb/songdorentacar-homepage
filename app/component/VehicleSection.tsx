@@ -18,7 +18,22 @@ const cars = [
     desc: "VIP 의전 · 프리미엄 단기렌트",
     badge: "VIP",
     stock: "보유 1대",
+  }, 
+  {
+    name: "벤츠 E클래스",
+    image: "/cars/eclass.jpg",
+    desc: "가솔린 · 프리미엄 수입 세단",
+    badge: "PREMIUM",
+    stock: "보유 1대",
   },
+  {
+    name: "제네시스 G80",
+    image: "/cars/g80.jpg",
+    desc: "가솔린 · 프리미엄 세단",
+    badge: "PREMIUM",
+    stock: "보유 1대",
+  },
+
   {
     name: "디 올 뉴 그랜저 GN7",
     image: "/cars/grandeur.jpg",
@@ -99,11 +114,11 @@ export default function VehicleSection() {
           </p>
 
           <h2 className="mt-4 text-5xl font-black text-gray-900">
-            보유 차량
+            인천 사고대차 · 단기렌트 보유 차량
           </h2>
 
           <p className="mt-5 text-lg text-gray-600">
-            한솔네트웍스 송도지점 신차급 차량
+            한솔네트웍스 신차급 렌터카 · 인천 전 지역 출장 배차
           </p>
 
         </div>

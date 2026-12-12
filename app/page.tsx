@@ -1,5 +1,6 @@
 import Header from "./component/Header";
 import Hero from "./component/Hero";
+import VideoSection from "./component/VideoSection";
 import ServiceSection from "./component/ServiceSection";
 import StatisticsSection from "./component/StatisticsSection";
 import VehicleSection from "./component/VehicleSection";
@@ -19,6 +20,8 @@ export default function Home() {
 
       <main>
         <Hero />
+
+        <VideoSection />
 
         <StatisticsSection />
 

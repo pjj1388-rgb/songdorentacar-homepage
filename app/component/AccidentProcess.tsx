@@ -54,7 +54,7 @@ export default function AccidentProcess() {
           수리 완료 후 전문 검수 및 차량 회수까지
           <span className="font-semibold text-yellow-400">
             {" "}
-            한솔네트웍스 송도지점
+            한솔네트웍스 인천
           </span>
           이 원스톱으로 진행해드립니다.
         </p>

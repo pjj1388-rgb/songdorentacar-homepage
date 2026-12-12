@@ -108,14 +108,14 @@ export default function ServiceSection() {
                   className="text-yellow-400"
                   size={20}
                 />
-                송도 · 인천 전지역 배차
+                인천 전지역 빠른 배차
               </div>
                             <div className="flex items-center gap-3 text-white">
                 <CarFront
                   className="text-yellow-400"
                   size={20}
                 />
-                다양한 사고대차 차량 보유
+                다양한 사고대차 차량 보유 모닝부터 벤츠까지
               </div>
 
             </div>
@@ -180,7 +180,7 @@ export default function ServiceSection() {
                   className="text-yellow-400"
                   size={20}
                 />
-                일렌트 · 주렌트 · 월렌트
+                일렌트 · 주렌트 
               </div>
                             <div className="flex items-center gap-3 text-white">
                 <ShieldCheck
