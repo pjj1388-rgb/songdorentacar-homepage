@@ -21,11 +21,11 @@ export default function ReviewSection() {
     >
       <div className="mx-auto max-w-7xl px-6">
         <div className="text-center">
-          <span className="text-sm tracking-[6px] text-sky-400">
+          <span className="text-sm tracking-wide text-sky-400">
             CUSTOMER REVIEW
           </span>
 
-          <h2 className="mt-4 text-5xl font-black text-white">
+          <h2 className="mt-4 text-5xl font-bold text-white">
             고객 후기
           </h2>
 
@@ -38,7 +38,7 @@ export default function ReviewSection() {
           {reviews.map((review, index) => (
             <div
               key={index}
-              className="rounded-3xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:-translate-y-3 hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+              className="rounded-xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
             >
               <div className="text-2xl text-sky-400">
                 ★★★★★

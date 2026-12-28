@@ -48,10 +48,10 @@ export default function BlogCaseSection() {
   return (
     <section className="bg-[#06182e] py-24">
       <div className="mx-auto max-w-7xl px-6">
-        <p className="text-center text-sm font-bold tracking-[8px] text-sky-400">
+        <p className="text-center text-sm font-bold tracking-wide text-sky-400">
           REAL CASES
         </p>
-        <h2 className="mt-4 text-center text-4xl font-black text-white md:text-5xl">
+        <h2 className="mt-4 text-center text-4xl font-bold text-white md:text-5xl">
           블로그 실제 사례
         </h2>
         <p className="mt-4 text-center text-gray-400">
@@ -61,28 +61,28 @@ export default function BlogCaseSection() {
         <div className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-4">
           <button
             onClick={() => setTab("accident")}
-            className={`rounded-3xl border p-6 text-left transition ${
+            className={`rounded-xl border p-6 text-left transition ${
               tab === "accident"
                 ? "border-sky-400 bg-sky-400 text-black"
                 : "border-white/10 bg-[#0a2340] text-white hover:border-sky-400/60"
             }`}
           >
             <CarFront className="h-8 w-8" />
-            <span className="mt-3 block text-2xl font-black">사고대차</span>
+            <span className="mt-3 block text-2xl font-bold">사고대차</span>
             <span className="mt-1 block text-sm opacity-80">
               보험대차 · 사고수리 원스톱
             </span>
           </button>
           <button
             onClick={() => setTab("rent")}
-            className={`rounded-3xl border p-6 text-left transition ${
+            className={`rounded-xl border p-6 text-left transition ${
               tab === "rent"
                 ? "border-sky-400 bg-sky-400 text-black"
                 : "border-white/10 bg-[#0a2340] text-white hover:border-sky-400/60"
             }`}
           >
             <KeyRound className="h-8 w-8" />
-            <span className="mt-3 block text-2xl font-black">단기렌트</span>
+            <span className="mt-3 block text-2xl font-bold">단기렌트</span>
             <span className="mt-1 block text-sm opacity-80">
               단기렌트 · 월렌트 딜리버리
             </span>
@@ -96,7 +96,7 @@ export default function BlogCaseSection() {
               href={c.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-3xl border border-white/10 bg-[#0a2340] p-7 transition hover:border-sky-400/60"
+              className="group rounded-xl border border-white/10 bg-[#0a2340] p-7 transition hover:border-sky-400/60"
             >
               <div className="flex items-start justify-between gap-4">
                 <h3 className="text-xl font-bold text-white group-hover:text-sky-300">

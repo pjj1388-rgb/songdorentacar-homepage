@@ -47,7 +47,7 @@ export default function Hero() {
               initial={{ opacity: 0, y: 25 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: .3 }}
-              className="mt-6 text-white font-black leading-tight text-5xl md:text-7xl"
+              className="mt-6 text-white font-bold leading-tight text-5xl md:text-7xl"
             >
               송도·인천 사고대차
               <br />
@@ -111,7 +111,7 @@ export default function Hero() {
 
               <a
                 href="#vehicle"
-                className="rounded-full bg-sky-400 px-8 py-4 font-bold text-black transition duration-300 hover:scale-105 hover:bg-sky-300"
+                className="rounded-full bg-sky-400 px-8 py-4 font-bold text-black transition duration-300 hover:bg-sky-300"
               >
                 차량 둘러보기
               </a>
@@ -133,28 +133,28 @@ export default function Hero() {
               className="mt-16 grid grid-cols-2 gap-5 md:grid-cols-4"
             >
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-black text-sky-400">24H</p>
+                <p className="text-3xl font-bold text-sky-400">24H</p>
                 <p className="mt-2 text-sm text-gray-300">
                   연중무휴 사고대차 상담
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-black text-sky-400">100%</p>
+                <p className="text-3xl font-bold text-sky-400">100%</p>
                 <p className="mt-2 text-sm text-gray-300">
                   금연 차량 운영
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-black text-sky-400">Premium</p>
+                <p className="text-3xl font-bold text-sky-400">Premium</p>
                 <p className="mt-2 text-sm text-gray-300">
                   신차급 차량 관리
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-black text-sky-400">365</p>
+                <p className="text-3xl font-bold text-sky-400">365</p>
                 <p className="mt-2 text-sm text-gray-300">
                   인천 전 지역 배차
                 </p>
@@ -181,7 +181,7 @@ export default function Hero() {
           }}
           className="flex flex-col items-center text-white"
         >
-          <span className="mb-2 text-xs tracking-[4px] uppercase text-gray-300">
+          <span className="mb-2 text-xs tracking-wide uppercase text-gray-300">
             Scroll
           </span>
 

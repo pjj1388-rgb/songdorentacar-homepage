@@ -37,7 +37,7 @@ export default function MobileBar() {
   rel="noopener noreferrer"
   className="flex flex-col items-center justify-center gap-1 py-3 text-white transition hover:bg-white hover:text-black"
 >
-  🥕
+  당근
   <span className="text-xs font-bold">
     당근
   </span>

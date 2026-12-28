@@ -109,11 +109,11 @@ export default function VehicleSection() {
 
         <div className="mb-14 text-center">
 
-          <p className="font-semibold tracking-[5px] text-sky-500">
+          <p className="font-semibold tracking-wide text-sky-500">
             PREMIUM FLEET
           </p>
 
-          <h2 className="mt-4 text-5xl font-black text-gray-900">
+          <h2 className="mt-4 text-5xl font-bold text-gray-900">
             인천 사고대차 · 단기렌트 보유 차량
           </h2>
 
@@ -135,7 +135,7 @@ export default function VehicleSection() {
                   {cars.map((car) => (
             <div
               key={car.name}
-              className="group overflow-hidden rounded-3xl bg-white shadow-xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl"
+              className="group overflow-hidden rounded-xl bg-white shadow-xl transition-all duration-300 hover:shadow-2xl"
             >
               {/* 이미지 */}
               <div className="relative aspect-[16/10] overflow-hidden">
@@ -157,7 +157,7 @@ export default function VehicleSection() {
 
                 <div>
 
-                  <h3 className="text-2xl font-black text-gray-900">
+                  <h3 className="text-2xl font-bold text-gray-900">
                     {car.name}
                   </h3>
 
@@ -175,7 +175,7 @@ export default function VehicleSection() {
 
                   <a
                     href="tel:01022213110"
-                    className="rounded-xl bg-sky-400 px-5 py-3 font-bold text-black transition hover:scale-105 hover:bg-sky-300"
+                    className="rounded-xl bg-sky-400 px-5 py-3 font-bold text-black transition hover:bg-sky-300"
                   >
                     상담하기
                   </a>

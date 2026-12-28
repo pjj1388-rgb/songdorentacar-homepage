@@ -45,11 +45,11 @@ export default function ServiceSection() {
           viewport={{ once: true }}
           className="text-center"
         >
-          <p className="tracking-[6px] font-semibold text-sky-400">
+          <p className="tracking-wide font-semibold text-sky-400">
             OUR SERVICE
           </p>
 
-          <h2 className="mt-5 text-5xl font-black text-white">
+          <h2 className="mt-5 text-5xl font-bold text-white">
             어떤 서비스가 필요하신가요?
           </h2>
 
@@ -67,7 +67,7 @@ export default function ServiceSection() {
           <motion.div
             whileHover={{ y: -8 }}
             transition={{ duration: 0.3 }}
-            className="group rounded-3xl border border-white/10 bg-[#0a2340] p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+            className="group rounded-xl border border-white/10 bg-[#0a2340] p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
           >
 
             <div className="flex items-center gap-4">
@@ -81,7 +81,7 @@ export default function ServiceSection() {
                   ACCIDENT RENTAL
                 </p>
 
-                <h3 className="text-4xl font-black text-white">
+                <h3 className="text-4xl font-bold text-white">
                   사고대차
                 </h3>
               </div>
@@ -123,7 +123,7 @@ export default function ServiceSection() {
             <button
               type="button"
               onClick={() => scrollToSection("accident")}
-              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full bg-sky-400 px-7 py-4 font-bold text-black transition duration-300 hover:scale-105 active:scale-95"
+              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full bg-sky-400 px-7 py-4 font-bold text-black transition duration-300 active:scale-95"
             >
               사고대차 안내
               <ArrowRight size={18} />
@@ -136,7 +136,7 @@ export default function ServiceSection() {
           <motion.div
             whileHover={{ y: -8 }}
             transition={{ duration: 0.3 }}
-            className="group rounded-3xl border border-white/10 bg-[#0a2340] p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+            className="group rounded-xl border border-white/10 bg-[#0a2340] p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
           >
 
             <div className="flex items-center gap-4">
@@ -151,7 +151,7 @@ export default function ServiceSection() {
                   SHORT RENT
                 </p>
 
-                <h3 className="text-4xl font-black text-white">
+                <h3 className="text-4xl font-bold text-white">
                   단기렌트
                 </h3>
 

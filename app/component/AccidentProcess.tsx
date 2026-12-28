@@ -40,11 +40,11 @@ export default function AccidentProcess() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#facc1515,transparent_55%)]" />
 
       <div className="relative mx-auto max-w-7xl px-6">
-        <p className="text-center text-sm font-bold tracking-[8px] uppercase text-sky-400">
+        <p className="text-center text-sm font-bold tracking-wide uppercase text-sky-400">
           PREMIUM ACCIDENT SERVICE
         </p>
 
-        <h2 className="mt-5 text-center text-4xl font-black text-white md:text-5xl">
+        <h2 className="mt-5 text-center text-4xl font-bold text-white md:text-5xl">
           사고대차 진행절차
         </h2>
 
@@ -66,9 +66,9 @@ export default function AccidentProcess() {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-3xl border border-sky-500/20 bg-zinc-900 p-10 shadow-xl transition-all duration-300 hover:-translate-y-3 hover:border-sky-400 hover:shadow-sky-500/20"
+                className="group relative overflow-hidden rounded-xl border border-sky-500/20 bg-zinc-900 p-10 shadow-xl transition-all duration-300 hover:border-sky-400 hover:shadow-sky-500/20"
               >
-                <div className="absolute right-6 top-5 text-6xl font-black text-white/5">
+                <div className="absolute right-6 top-5 text-6xl font-bold text-white/5">
                   0{index + 1}
                 </div>
 
@@ -89,7 +89,7 @@ export default function AccidentProcess() {
                   <>
                     <a
                       href="tel:01022213110"
-                      className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-sky-400 px-5 py-4 text-lg font-black text-black transition hover:scale-105 hover:bg-sky-300"
+                      className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-sky-400 px-5 py-4 text-lg font-bold text-black transition hover:bg-sky-300"
                     >
                       📞 지금 전화하기
                     </a>

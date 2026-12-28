@@ -19,11 +19,11 @@ export default function ContactSection() {
 
         <div className="mb-16 text-center">
 
-          <p className="font-semibold tracking-[6px] text-sky-400">
+          <p className="font-semibold tracking-wide text-sky-400">
             CONTACT
           </p>
 
-          <h2 className="mt-4 text-5xl font-black text-white">
+          <h2 className="mt-4 text-5xl font-bold text-white">
             한솔네트웍스
             <span className="text-sky-400"> 24시 상담</span>
           </h2>
@@ -38,7 +38,7 @@ export default function ContactSection() {
 
           {/* Left */}
 
-          <div className="rounded-3xl border border-white/10 bg-[#0c2a4d] p-10">
+          <div className="rounded-xl border border-white/10 bg-[#0c2a4d] p-10">
 
             <div className="space-y-8">
 
@@ -52,7 +52,7 @@ export default function ContactSection() {
                     사고대차 상담 및 배차 문의
                   </p>
 
-                  <h3 className="mt-1 text-3xl font-black text-white">
+                  <h3 className="mt-1 text-3xl font-bold text-white">
                     010-2221-3110
                   </h3>
 
@@ -104,7 +104,7 @@ export default function ContactSection() {
 
               <a
                 href="tel:01022213110"
-                className="rounded-full bg-sky-400 px-8 py-4 font-bold text-black transition hover:scale-105"
+                className="rounded-full bg-sky-400 px-8 py-4 font-bold text-black transition"
               >
                 사고대차 전화상담
               </a>

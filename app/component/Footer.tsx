@@ -13,7 +13,7 @@ export default function Footer() {
 
           {/* 회사 */}
           <div>
-            <h2 className="text-3xl font-black text-white">
+            <h2 className="text-3xl font-bold text-white">
               한솔<span className="text-sky-400">네트웍스</span>
             </h2>
 
@@ -87,7 +87,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               className="block text-gray-300 hover:text-sky-400 transition"
             >
-              🥕 당근마켓
+              당근마켓
             </a>
           </div>
 
