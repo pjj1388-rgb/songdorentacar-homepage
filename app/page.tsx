@@ -13,6 +13,7 @@ import ReviewSection from "./component/ReviewSection";
 import ContactSection from "./component/ContactSection";
 import Footer from "./component/Footer";
 import MobileBar from "./component/MobileBar";
+import ReservationBanner from "./component/ReservationBanner";
 
 export default function Home() {
   return (
@@ -48,6 +49,8 @@ export default function Home() {
       <Footer />
 
       <MobileBar />
+
+      <ReservationBanner />
     </>
   );
 }
