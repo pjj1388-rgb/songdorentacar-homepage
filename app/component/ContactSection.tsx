@@ -29,7 +29,7 @@ export default function ContactSection() {
           </h2>
 
           <p className="mt-5 text-lg text-gray-400">
-            인천 전 지역 사고대차 · 보험대차 · 단기렌트 전문
+            송도사고대차 · 인천사고대차 · 보험대차 · 단기렌트 전문
           </p>
 
         </div>
@@ -71,8 +71,10 @@ export default function ContactSection() {
                   </p>
 
                   <h3 className="mt-1 text-xl font-bold text-white">
-                    인천 전 지역
-                  </h3>
+                    인천 연수구 송도동 112 상가 102호
+                    </h3>
+
+                    <p className="mt-1 text-sm text-gray-400">송도·인천 전 지역 출장 배차</p>
 
                 </div>
 
@@ -127,7 +129,7 @@ export default function ContactSection() {
             <div className="rounded-2xl bg-[#181818] p-7">
               <CarFront className="text-yellow-400" />
               <h3 className="mt-4 text-2xl font-bold text-white">
-                인천 사고대차 전문
+                송도·인천 사고대차 전문
               </h3>
               <p className="mt-3 text-gray-400">
                 사고현장 출동부터 보험대차, 렌터카 배차,
