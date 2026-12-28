@@ -22,15 +22,15 @@ export default function Header() {
           : "bg-white"
       }`}
     >
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
 
         {/* Logo */}
         <a href="/" className="leading-none">
-          <p className="text-2xl font-extrabold text-slate-900">
+          <p className="text-xl font-extrabold text-slate-900">
             한솔네트웍스
           </p>
 
-          <p className="mt-1 text-base font-bold text-emerald-600">
+          <p className="text-sm font-bold text-emerald-600">
             송도지점
           </p>
         </a>
