@@ -89,6 +89,11 @@ export default function BlogCaseSection() {
           </button>
         </div>
 
+        {tab === "rent" && (
+          <div className="mx-auto mt-8 max-w-sm overflow-hidden rounded-2xl border border-slate-200">
+            <video src="/rent-case.mp4" controls playsInline preload="metadata" className="w-full" />
+          </div>
+        )}
         {tab === "accident" && (
           <div className="mx-auto mt-8 max-w-sm overflow-hidden rounded-2xl border border-slate-200">
             <video src="/accident-case.mp4" controls playsInline preload="metadata" className="w-full" />
