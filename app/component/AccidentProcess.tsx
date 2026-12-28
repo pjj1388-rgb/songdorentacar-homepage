@@ -40,7 +40,7 @@ export default function AccidentProcess() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#facc1515,transparent_55%)]" />
 
       <div className="relative mx-auto max-w-7xl px-6">
-        <p className="text-center text-sm font-bold tracking-wide uppercase text-sky-400">
+        <p className="text-center text-sm font-bold tracking-wide uppercase text-emerald-500">
           PREMIUM ACCIDENT SERVICE
         </p>
 
@@ -52,7 +52,7 @@ export default function AccidentProcess() {
           현장출동! 사고 접수부터 보험사 확인, 차량 배차,
           <br />
           수리 완료 후 전문 검수 및 차량 회수까지
-          <span className="font-semibold text-sky-400">
+          <span className="font-semibold text-emerald-500">
             {" "}
             한솔네트웍스 인천
           </span>
@@ -66,13 +66,13 @@ export default function AccidentProcess() {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-xl border border-sky-500/20 bg-white p-10 shadow-xl transition-all duration-300 hover:border-sky-400 hover:shadow-sky-500/20"
+                className="group relative overflow-hidden rounded-xl border border-emerald-600/20 bg-white p-10 shadow-xl transition-all duration-300 hover:border-emerald-500 hover:shadow-emerald-600/20"
               >
                 <div className="absolute right-6 top-5 text-6xl font-bold text-slate-900/5">
                   0{index + 1}
                 </div>
 
-                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-sky-400 transition duration-300 group-hover:scale-110">
+                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-emerald-500 transition duration-300 group-hover:scale-110">
                   <Icon size={36} className="text-black" />
                 </div>
 
@@ -89,7 +89,7 @@ export default function AccidentProcess() {
                   <>
                     <a
                       href="tel:01022213110"
-                      className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-sky-400 px-5 py-4 text-lg font-bold text-black transition hover:bg-sky-300"
+                      className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-emerald-500 px-5 py-4 text-lg font-bold text-black transition hover:bg-emerald-400"
                     >
                       📞 지금 전화하기
                     </a>
@@ -102,7 +102,7 @@ export default function AccidentProcess() {
                   </>
                 )}
 
-                <div className="mt-8 h-1 w-14 rounded-full bg-sky-400 transition-all duration-300 group-hover:w-24" />
+                <div className="mt-8 h-1 w-14 rounded-full bg-emerald-500 transition-all duration-300 group-hover:w-24" />
               </div>
             );
           })}

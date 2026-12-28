@@ -25,7 +25,7 @@ export default function ReservationBanner() {
     <>
       <button
         onClick={() => setOpen(true)}
-        className="fixed right-4 bottom-24 z-50 flex items-center gap-2 rounded-full bg-sky-400 px-5 py-3 font-bold text-black shadow-2xl transition md:bottom-6"
+        className="fixed right-4 bottom-24 z-50 flex items-center gap-2 rounded-full bg-emerald-500 px-5 py-3 font-bold text-black shadow-2xl transition md:bottom-6"
       >
         <CarFront className="h-5 w-5" />
         사고대차 예약
@@ -51,34 +51,34 @@ export default function ReservationBanner() {
                 value={car}
                 onChange={(e) => setCar(e.target.value)}
                 placeholder="사고차종 (예: 쏘렌토)"
-                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-sky-400"
+                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-emerald-500"
               />
               <input
                 value={age}
                 onChange={(e) => setAge(e.target.value)}
                 placeholder="나이 (예: 41)"
                 inputMode="numeric"
-                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-sky-400"
+                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-emerald-500"
               />
               <input
                 value={address}
                 onChange={(e) => setAddress(e.target.value)}
                 placeholder="차량받을주소"
-                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-sky-400"
+                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-emerald-500"
               />
               <input
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="연락처 (예: 010-0000-0000)"
                 inputMode="tel"
-                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-sky-400"
+                className="w-full rounded-2xl border border-white/10 bg-[#06182e] px-4 py-3 outline-none placeholder:text-gray-500 focus:border-emerald-500"
               />
             </div>
 
             <button
               onClick={submit}
               disabled={!car || !age || !address || !phone}
-              className="mt-5 w-full rounded-2xl bg-sky-400 py-4 text-lg font-bold text-black transition enabled:hover:bg-sky-300 disabled:opacity-40"
+              className="mt-5 w-full rounded-2xl bg-emerald-500 py-4 text-lg font-bold text-black transition enabled:hover:bg-emerald-400 disabled:opacity-40"
             >
               문자로 예약 보내기
             </button>

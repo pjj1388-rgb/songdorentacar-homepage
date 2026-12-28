@@ -14,7 +14,7 @@ export default function MobileBar() {
 
         <a
           href="tel:01022213110"
-          className="flex flex-col items-center justify-center gap-1 py-3 text-sky-400 transition hover:bg-sky-400 hover:text-black"
+          className="flex flex-col items-center justify-center gap-1 py-3 text-emerald-500 transition hover:bg-emerald-500 hover:text-black"
         >
           <Phone size={22} />
           <span className="text-xs font-bold">

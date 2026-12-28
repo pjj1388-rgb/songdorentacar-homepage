@@ -21,7 +21,7 @@ export default function ReviewSection() {
     >
       <div className="mx-auto max-w-7xl px-6">
         <div className="text-center">
-          <span className="text-sm tracking-wide text-sky-400">
+          <span className="text-sm tracking-wide text-emerald-500">
             CUSTOMER REVIEW
           </span>
 
@@ -38,9 +38,9 @@ export default function ReviewSection() {
           {reviews.map((review, index) => (
             <div
               key={index}
-              className="rounded-xl border border-slate-200 bg-white p-8 backdrop-blur-xl transition-all duration-300 hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+              className="rounded-xl border border-slate-200 bg-white p-8 backdrop-blur-xl transition-all duration-300 hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-600/10"
             >
-              <div className="text-2xl text-sky-400">
+              <div className="text-2xl text-emerald-500">
                 ★★★★★
               </div>
 
@@ -49,7 +49,7 @@ export default function ReviewSection() {
               </p>
 
               <div className="mt-8 flex items-center gap-3">
-                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-sky-400 font-bold text-black">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500 font-bold text-black">
                   {review.name.substring(0, 1)}
                 </div>
 

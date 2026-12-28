@@ -48,7 +48,7 @@ export default function BlogCaseSection() {
   return (
     <section className="bg-white py-24">
       <div className="mx-auto max-w-7xl px-6">
-        <p className="text-center text-sm font-bold tracking-wide text-sky-400">
+        <p className="text-center text-sm font-bold tracking-wide text-emerald-500">
           REAL CASES
         </p>
         <h2 className="mt-4 text-center text-4xl font-bold text-slate-900 md:text-5xl">
@@ -63,8 +63,8 @@ export default function BlogCaseSection() {
             onClick={() => setTab("accident")}
             className={`rounded-xl border p-6 text-left transition ${
               tab === "accident"
-                ? "border-sky-400 bg-sky-400 text-black"
-                : "border-slate-200 bg-white text-slate-900 hover:border-sky-400/60"
+                ? "border-emerald-500 bg-emerald-500 text-black"
+                : "border-slate-200 bg-white text-slate-900 hover:border-emerald-500/60"
             }`}
           >
             <CarFront className="h-8 w-8" />
@@ -77,8 +77,8 @@ export default function BlogCaseSection() {
             onClick={() => setTab("rent")}
             className={`rounded-xl border p-6 text-left transition ${
               tab === "rent"
-                ? "border-sky-400 bg-sky-400 text-black"
-                : "border-slate-200 bg-white text-slate-900 hover:border-sky-400/60"
+                ? "border-emerald-500 bg-emerald-500 text-black"
+                : "border-slate-200 bg-white text-slate-900 hover:border-emerald-500/60"
             }`}
           >
             <KeyRound className="h-8 w-8" />
@@ -96,13 +96,13 @@ export default function BlogCaseSection() {
               href={c.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-xl border border-slate-200 bg-white p-7 transition hover:border-sky-400/60"
+              className="group rounded-xl border border-slate-200 bg-white p-7 transition hover:border-emerald-500/60"
             >
               <div className="flex items-start justify-between gap-4">
-                <h3 className="text-xl font-bold text-slate-900 group-hover:text-sky-300">
+                <h3 className="text-xl font-bold text-slate-900 group-hover:text-emerald-400">
                   {c.title}
                 </h3>
-                <ArrowUpRight className="h-6 w-6 shrink-0 text-sky-400" />
+                <ArrowUpRight className="h-6 w-6 shrink-0 text-emerald-500" />
               </div>
               <p className="mt-3 leading-7 text-slate-600">{c.desc}</p>
             </a>
@@ -115,7 +115,7 @@ export default function BlogCaseSection() {
             href={BLOG}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-bold text-sky-400 underline underline-offset-4 hover:text-sky-300"
+            className="font-bold text-emerald-500 underline underline-offset-4 hover:text-emerald-400"
           >
             blog.naver.com/songdorentacar
           </a>

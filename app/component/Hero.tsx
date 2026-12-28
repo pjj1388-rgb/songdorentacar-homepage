@@ -21,8 +21,8 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40" />
 
       {/* Gold Blur */}
-      <div className="pointer-events-none absolute -left-32 top-40 h-80 w-80 rounded-full bg-sky-500/10 blur-[140px]" />
-      <div className="pointer-events-none absolute right-0 bottom-0 h-96 w-96 rounded-full bg-sky-400/10 blur-[180px]" />
+      <div className="pointer-events-none absolute -left-32 top-40 h-80 w-80 rounded-full bg-emerald-600/10 blur-[140px]" />
+      <div className="pointer-events-none absolute right-0 bottom-0 h-96 w-96 rounded-full bg-emerald-500/10 blur-[180px]" />
 
       <div className="relative z-20 flex h-full items-center">
         <div className="mx-auto w-full max-w-7xl px-6">
@@ -38,7 +38,7 @@ export default function Hero() {
               initial={{ opacity: 0, letterSpacing: "0px" }}
               animate={{ opacity: 1, letterSpacing: "6px" }}
               transition={{ delay: .2 }}
-              className="text-sky-400 text-sm font-bold uppercase"
+              className="text-emerald-500 text-sm font-bold uppercase"
             >
               한솔네트웍스 · HANSOL NETWORKS
             </motion.p>
@@ -51,7 +51,7 @@ export default function Hero() {
             >
               송도·인천 사고대차
               <br />
-              <span className="text-sky-400">
+              <span className="text-emerald-500">
                 24시 전문
               </span>
             </motion.h1>
@@ -80,23 +80,23 @@ export default function Hero() {
               className="mt-10 flex flex-wrap gap-3"
             >
 
-              <div className="flex items-center gap-2 rounded-full border border-sky-400/40 bg-sky-500/10 px-5 py-3 text-white">
-                <ShieldCheck className="h-5 w-5 text-sky-400" />
+              <div className="flex items-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-600/10 px-5 py-3 text-white">
+                <ShieldCheck className="h-5 w-5 text-emerald-500" />
                 송도·인천 사고대차
               </div>
 
               <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-white">
-                <CarFront className="h-5 w-5 text-sky-400" />
+                <CarFront className="h-5 w-5 text-emerald-500" />
                 인천 단기렌트
               </div>
 
               <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-white">
-                <Clock3 className="h-5 w-5 text-sky-400" />
+                <Clock3 className="h-5 w-5 text-emerald-500" />
                 24시간 상담
               </div>
 
               <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-white">
-                <Sparkles className="h-5 w-5 text-sky-400" />
+                <Sparkles className="h-5 w-5 text-emerald-500" />
                 100% 금연차량
               </div>
 
@@ -111,7 +111,7 @@ export default function Hero() {
 
               <a
                 href="#vehicle"
-                className="rounded-full bg-sky-400 px-8 py-4 font-bold text-black transition duration-300 hover:bg-sky-300"
+                className="rounded-full bg-emerald-500 px-8 py-4 font-bold text-black transition duration-300 hover:bg-emerald-400"
               >
                 차량 둘러보기
               </a>
@@ -133,28 +133,28 @@ export default function Hero() {
               className="mt-16 grid grid-cols-2 gap-5 md:grid-cols-4"
             >
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-bold text-sky-400">24H</p>
+                <p className="text-3xl font-bold text-emerald-500">24H</p>
                 <p className="mt-2 text-sm text-gray-300">
                   연중무휴 사고대차 상담
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-bold text-sky-400">100%</p>
+                <p className="text-3xl font-bold text-emerald-500">100%</p>
                 <p className="mt-2 text-sm text-gray-300">
                   금연 차량 운영
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-bold text-sky-400">Premium</p>
+                <p className="text-3xl font-bold text-emerald-500">Premium</p>
                 <p className="mt-2 text-sm text-gray-300">
                   신차급 차량 관리
                 </p>
               </div>
 
               <div className="rounded-2xl border border-white/10 bg-white/5 p-5 backdrop-blur">
-                <p className="text-3xl font-bold text-sky-400">365</p>
+                <p className="text-3xl font-bold text-emerald-500">365</p>
                 <p className="mt-2 text-sm text-gray-300">
                   인천 전 지역 배차
                 </p>
@@ -192,11 +192,11 @@ export default function Hero() {
                 repeat: Infinity,
                 duration: 1.8,
               }}
-              className="h-2 w-2 rounded-full bg-sky-400"
+              className="h-2 w-2 rounded-full bg-emerald-500"
             />
           </div>
 
-          <ChevronDown className="mt-2 h-5 w-5 text-sky-400" />
+          <ChevronDown className="mt-2 h-5 w-5 text-emerald-500" />
         </motion.div>
       </motion.a>
     </section>

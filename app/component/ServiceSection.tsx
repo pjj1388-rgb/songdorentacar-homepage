@@ -34,7 +34,7 @@ export default function ServiceSection() {
       id="service"
       className="relative overflow-hidden bg-white py-28"
     >
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-sky-500/5 to-transparent" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-emerald-600/5 to-transparent" />
 
       <div className="relative z-10 mx-auto max-w-7xl px-6">
 
@@ -45,7 +45,7 @@ export default function ServiceSection() {
           viewport={{ once: true }}
           className="text-center"
         >
-          <p className="tracking-wide font-semibold text-sky-400">
+          <p className="tracking-wide font-semibold text-emerald-500">
             OUR SERVICE
           </p>
 
@@ -67,17 +67,17 @@ export default function ServiceSection() {
           <motion.div
             whileHover={{ y: -8 }}
             transition={{ duration: 0.3 }}
-            className="group rounded-xl border border-slate-200 bg-white p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+            className="group rounded-xl border border-slate-200 bg-white p-10 transition-all hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-600/10"
           >
 
             <div className="flex items-center gap-4">
 
-              <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-400 text-black">
+              <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500 text-black">
                 <ShieldCheck size={34} />
               </div>
 
               <div>
-                <p className="font-semibold text-sky-400">
+                <p className="font-semibold text-emerald-500">
                   ACCIDENT RENTAL
                 </p>
 
@@ -97,7 +97,7 @@ export default function ServiceSection() {
 
               <div className="flex items-center gap-3 text-slate-900">
                 <Clock3
-                  className="text-sky-400"
+                  className="text-emerald-500"
                   size={20}
                 />
                 24시간 상담
@@ -105,14 +105,14 @@ export default function ServiceSection() {
 
               <div className="flex items-center gap-3 text-slate-900">
                 <MapPinned
-                  className="text-sky-400"
+                  className="text-emerald-500"
                   size={20}
                 />
                 인천 전지역 빠른 배차
               </div>
                             <div className="flex items-center gap-3 text-slate-900">
                 <CarFront
-                  className="text-sky-400"
+                  className="text-emerald-500"
                   size={20}
                 />
                 다양한 사고대차 차량 보유 모닝부터 벤츠까지
@@ -123,7 +123,7 @@ export default function ServiceSection() {
             <button
               type="button"
               onClick={() => scrollToSection("accident")}
-              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full bg-sky-400 px-7 py-4 font-bold text-black transition duration-300 active:scale-95"
+              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full bg-emerald-500 px-7 py-4 font-bold text-black transition duration-300 active:scale-95"
             >
               사고대차 안내
               <ArrowRight size={18} />
@@ -136,18 +136,18 @@ export default function ServiceSection() {
           <motion.div
             whileHover={{ y: -8 }}
             transition={{ duration: 0.3 }}
-            className="group rounded-xl border border-slate-200 bg-white p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+            className="group rounded-xl border border-slate-200 bg-white p-10 transition-all hover:border-emerald-500/50 hover:shadow-2xl hover:shadow-emerald-600/10"
           >
 
             <div className="flex items-center gap-4">
 
-              <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-sky-400 text-black">
+              <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-emerald-500 text-black">
                 <Plane size={34} />
               </div>
 
               <div>
 
-                <p className="font-semibold text-sky-400">
+                <p className="font-semibold text-emerald-500">
                   SHORT RENT
                 </p>
 
@@ -169,7 +169,7 @@ export default function ServiceSection() {
 
               <div className="flex items-center gap-3 text-slate-900">
                 <CarFront
-                  className="text-sky-400"
+                  className="text-emerald-500"
                   size={20}
                 />
                 세단 · SUV · 승합차
@@ -177,14 +177,14 @@ export default function ServiceSection() {
 
               <div className="flex items-center gap-3 text-slate-900">
                 <Clock3
-                  className="text-sky-400"
+                  className="text-emerald-500"
                   size={20}
                 />
                 일렌트 · 주렌트 
               </div>
                             <div className="flex items-center gap-3 text-slate-900">
                 <ShieldCheck
-                  className="text-sky-400"
+                  className="text-emerald-500"
                   size={20}
                 />
                 철저한 차량관리

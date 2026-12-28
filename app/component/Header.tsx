@@ -30,20 +30,20 @@ export default function Header() {
             한솔네트웍스
           </p>
 
-          <p className="mt-1 text-xl font-bold text-sky-400 tracking-wide">
+          <p className="mt-1 text-xl font-bold text-emerald-500 tracking-wide">
             송도지점
           </p>
         </a>
 
         {/* Menu */}
         <nav className="hidden lg:flex items-center gap-9 text-sm font-semibold text-white">
-          <a href="/" className="transition hover:text-sky-400">HOME</a>
-          <a href="/accident" className="transition hover:text-sky-400">사고대차</a>
-          <a href="/rent" className="transition hover:text-sky-400">단기렌트</a>
-          <a href="/vehicle" className="transition hover:text-sky-400">보유차량</a>
-          <a href="/cases" className="transition hover:text-sky-400">실제사례</a>
-          <a href="/contact" className="transition hover:text-sky-400">상담문의</a>
-          <a href="https://blog.naver.com/songdorentacar" target="_blank" rel="noopener noreferrer" className="transition hover:text-sky-400">블로그</a>
+          <a href="/" className="transition hover:text-emerald-500">HOME</a>
+          <a href="/accident" className="transition hover:text-emerald-500">사고대차</a>
+          <a href="/rent" className="transition hover:text-emerald-500">단기렌트</a>
+          <a href="/vehicle" className="transition hover:text-emerald-500">보유차량</a>
+          <a href="/cases" className="transition hover:text-emerald-500">실제사례</a>
+          <a href="/contact" className="transition hover:text-emerald-500">상담문의</a>
+          <a href="https://blog.naver.com/songdorentacar" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-500">블로그</a>
         </nav>
 
         {/* Call */}
@@ -51,7 +51,7 @@ export default function Header() {
 
           <a
             href="tel:01022213110"
-            className="flex items-center gap-2 rounded-full border border-sky-400 px-5 py-2 text-sky-400 transition hover:bg-sky-400 hover:text-black"
+            className="flex items-center gap-2 rounded-full border border-emerald-500 px-5 py-2 text-emerald-500 transition hover:bg-emerald-500 hover:text-black"
           >
             <Phone size={18} />
             전화상담
@@ -59,7 +59,7 @@ export default function Header() {
 
           <a
             href="tel:01022213110"
-            className="rounded-full bg-sky-400 px-6 py-2 font-bold text-black transition"
+            className="rounded-full bg-emerald-500 px-6 py-2 font-bold text-black transition"
           >
             010-2221-3110
           </a>
