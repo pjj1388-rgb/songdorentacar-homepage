@@ -11,7 +11,7 @@ export default function Hero() {
       {/* Background */}
       <Image
         src="/cars/grandeur.jpg"
-        alt="한솔네트웍스 인천 사고대차 렌터카 디 올 뉴 그랜저"
+        alt="한솔네트웍스 송도사고대차 인천사고대차 렌터카 디 올 뉴 그랜저"
         fill
         priority
         className="object-cover object-center scale-105"
@@ -49,7 +49,7 @@ export default function Hero() {
               transition={{ delay: .3 }}
               className="mt-6 text-white font-black leading-tight text-5xl md:text-7xl"
             >
-              인천사고대차
+              송도·인천 사고대차
               <br />
               <span className="text-yellow-400">
                 24시 전문
@@ -68,7 +68,7 @@ export default function Hero() {
                 한 번의 전화로 원스톱 사고처리.
               </span>
               <br />
-              인천 전 지역 신속 배차 및 딜리버리 서비스.
+              송도·인천 전 지역 신속 배차 및 딜리버리 서비스.
               <br />
               신차급 차량으로 고객님의 일상을 함께합니다.
             </motion.p>
@@ -82,7 +82,7 @@ export default function Hero() {
 
               <div className="flex items-center gap-2 rounded-full border border-yellow-400/40 bg-yellow-500/10 px-5 py-3 text-white">
                 <ShieldCheck className="h-5 w-5 text-yellow-400" />
-                인천 전 지역 사고대차
+                송도·인천 사고대차
               </div>
 
               <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-3 text-white">
