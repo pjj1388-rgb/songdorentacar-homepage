@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root{
-  --background:#0b0b0b;
-  --foreground:#ffffff;
+  --background:#ffffff;
+  --foreground:#0f172a;
   --gold:#f4bf24;
   --gold2:#e3ab08;
   --gray:#cfd3d8;
@@ -19,8 +19,8 @@ html{
 }
 
 body{
-  background:#0b0b0b;
-  color:#fff;
+  background:#ffffff;
+  color:#0f172a;
   overflow-x:hidden;
   font-family:
   Pretendard,
