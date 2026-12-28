@@ -2,6 +2,7 @@ import Header from "./component/Header";
 import Hero from "./component/Hero";
 import VideoSection from "./component/VideoSection";
 import ServiceSection from "./component/ServiceSection";
+import BlogCaseSection from "./component/BlogCaseSection";
 import StatisticsSection from "./component/StatisticsSection";
 import VehicleSection from "./component/VehicleSection";
 import AccidentProcess from "./component/AccidentProcess";
@@ -26,6 +27,8 @@ export default function Home() {
         <StatisticsSection />
 
         <ServiceSection />
+
+        <BlogCaseSection />
 
         <VehicleSection />
 
