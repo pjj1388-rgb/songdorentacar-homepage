@@ -102,7 +102,7 @@ export default function BlogCaseSection() {
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             {["/accident-case.mp4", "/accident-case2.mp4", "/accident-case3.mp4"].map((src) => (
               <div key={src} className="overflow-hidden rounded-2xl border border-slate-200">
-                <video src={src} controls playsInline preload="metadata" className="w-full" />
+                <video src={src} poster={src === "/accident-case.mp4" ? "/accident-case-poster.jpg" : undefined} controls playsInline preload="metadata" className="w-full" />
               </div>
             ))}
           </div>
