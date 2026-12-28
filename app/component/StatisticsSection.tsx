@@ -31,7 +31,7 @@ export default function StatisticsSection() {
           </p>
 
           <h2 className="mt-4 text-5xl font-black text-white">
-            인천사고대차 전문 한솔네트웍스
+            송도·인천 사고대차 전문 한솔네트웍스 송도지점
           </h2>
 
           <p className="mt-5 text-gray-400 text-lg">
