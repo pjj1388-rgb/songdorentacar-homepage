@@ -1,6 +1,6 @@
 export default function CTASection() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-r from-yellow-400 via-yellow-500 to-yellow-600 py-24">
+    <section className="relative overflow-hidden bg-gradient-to-r from-sky-400 via-sky-500 to-sky-600 py-24">
 
       <div className="absolute inset-0 bg-black/10"></div>
 

@@ -7,14 +7,14 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#080808]">
+    <footer className="border-t border-white/10 bg-[#04101f]">
       <div className="mx-auto max-w-7xl px-6 py-14">
         <div className="grid gap-10 lg:grid-cols-3">
 
           {/* 회사 */}
           <div>
             <h2 className="text-3xl font-black text-white">
-              한솔<span className="text-yellow-400">네트웍스</span>
+              한솔<span className="text-sky-400">네트웍스</span>
             </h2>
 
             <p className="mt-5 leading-8 text-gray-400">
@@ -31,14 +31,14 @@ export default function Footer() {
           {/* 정보 */}
           <div className="space-y-5">
             <div className="flex gap-3">
-              <Phone className="text-yellow-400" />
+              <Phone className="text-sky-400" />
               <span className="text-gray-300">
                 010-2221-3110
               </span>
             </div>
 
             <div className="flex gap-3">
-              <MapPin className="text-yellow-400" />
+              <MapPin className="text-sky-400" />
               <span className="text-gray-300">
                 인천 연수구 송도동 112 상가 102호
                 <br />
@@ -53,7 +53,7 @@ export default function Footer() {
             </div>
 
             <div className="flex gap-3">
-              <Clock3 className="text-yellow-400" />
+              <Clock3 className="text-sky-400" />
               <span className="text-gray-300">
                 365일 24시간 사고대차 상담
               </span>
@@ -66,7 +66,7 @@ export default function Footer() {
               href="https://blog.naver.com/songdorentacar"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 text-gray-300 hover:text-yellow-400 transition"
+              className="flex items-center gap-3 text-gray-300 hover:text-sky-400 transition"
             >
               <BookOpen size={18} />
               네이버 블로그
@@ -76,7 +76,7 @@ export default function Footer() {
               href="https://map.naver.com/p/entry/place/1559855268"
               target="_blank"
               rel="noopener noreferrer"
-              className="block text-gray-300 hover:text-yellow-400 transition"
+              className="block text-gray-300 hover:text-sky-400 transition"
             >
               📍 네이버 플레이스
             </a>
@@ -85,7 +85,7 @@ export default function Footer() {
               href="https://www.daangn.com/kr/local-profile/so46fy4cm3qr/?referrer=share"
               target="_blank"
               rel="noopener noreferrer"
-              className="block text-gray-300 hover:text-yellow-400 transition"
+              className="block text-gray-300 hover:text-sky-400 transition"
             >
               🥕 당근마켓
             </a>

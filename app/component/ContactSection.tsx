@@ -19,13 +19,13 @@ export default function ContactSection() {
 
         <div className="mb-16 text-center">
 
-          <p className="font-semibold tracking-[6px] text-yellow-400">
+          <p className="font-semibold tracking-[6px] text-sky-400">
             CONTACT
           </p>
 
           <h2 className="mt-4 text-5xl font-black text-white">
             한솔네트웍스
-            <span className="text-yellow-400"> 24시 상담</span>
+            <span className="text-sky-400"> 24시 상담</span>
           </h2>
 
           <p className="mt-5 text-lg text-gray-400">
@@ -38,13 +38,13 @@ export default function ContactSection() {
 
           {/* Left */}
 
-          <div className="rounded-3xl border border-white/10 bg-[#181818] p-10">
+          <div className="rounded-3xl border border-white/10 bg-[#0c2a4d] p-10">
 
             <div className="space-y-8">
 
               <div className="flex gap-5">
 
-                <Phone className="text-yellow-400" size={28} />
+                <Phone className="text-sky-400" size={28} />
 
                 <div>
 
@@ -62,7 +62,7 @@ export default function ContactSection() {
 
               <div className="flex gap-5">
 
-                <MapPin className="text-yellow-400" size={28} />
+                <MapPin className="text-sky-400" size={28} />
 
                 <div>
 
@@ -82,7 +82,7 @@ export default function ContactSection() {
 
               <div className="flex gap-5">
 
-                <Clock3 className="text-yellow-400" size={28} />
+                <Clock3 className="text-sky-400" size={28} />
 
                 <div>
 
@@ -104,7 +104,7 @@ export default function ContactSection() {
 
               <a
                 href="tel:01022213110"
-                className="rounded-full bg-yellow-400 px-8 py-4 font-bold text-black transition hover:scale-105"
+                className="rounded-full bg-sky-400 px-8 py-4 font-bold text-black transition hover:scale-105"
               >
                 사고대차 전화상담
               </a>
@@ -113,7 +113,7 @@ export default function ContactSection() {
                 href="https://blog.naver.com/songdorentacar"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="rounded-full border border-yellow-400 px-8 py-4 font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black"
+                className="rounded-full border border-sky-400 px-8 py-4 font-bold text-sky-400 transition hover:bg-sky-400 hover:text-black"
               >
                 사고대차 실제 사례
               </a>
@@ -126,8 +126,8 @@ export default function ContactSection() {
 
           <div className="grid gap-5">
 
-            <div className="rounded-2xl bg-[#181818] p-7">
-              <CarFront className="text-yellow-400" />
+            <div className="rounded-2xl bg-[#0c2a4d] p-7">
+              <CarFront className="text-sky-400" />
               <h3 className="mt-4 text-2xl font-bold text-white">
                 송도·인천 사고대차 전문
               </h3>
@@ -137,8 +137,8 @@ export default function ContactSection() {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-[#181818] p-7">
-              <Truck className="text-yellow-400" />
+            <div className="rounded-2xl bg-[#0c2a4d] p-7">
+              <Truck className="text-sky-400" />
               <h3 className="mt-4 text-2xl font-bold text-white">
                 인천 전 지역 무료 딜리버리
               </h3>
@@ -148,8 +148,8 @@ export default function ContactSection() {
               </p>
             </div>
 
-            <div className="rounded-2xl bg-[#181818] p-7">
-              <ShieldCheck className="text-yellow-400" />
+            <div className="rounded-2xl bg-[#0c2a4d] p-7">
+              <ShieldCheck className="text-sky-400" />
               <h3 className="mt-4 text-2xl font-bold text-white">
                 100% 금연차량
               </h3>

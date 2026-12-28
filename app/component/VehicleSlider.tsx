@@ -48,7 +48,7 @@ export default function VehicleSlider({ cars }: Props) {
                 priority
               />
 
-              <div className="absolute left-4 top-4 rounded-full bg-yellow-400 px-4 py-1 text-xs font-bold text-black">
+              <div className="absolute left-4 top-4 rounded-full bg-sky-400 px-4 py-1 text-xs font-bold text-black">
                 {car.badge}
               </div>
 
@@ -72,13 +72,13 @@ export default function VehicleSlider({ cars }: Props) {
 
               <div className="mt-6 flex items-center justify-between">
 
-                <span className="font-bold text-yellow-600">
+                <span className="font-bold text-sky-600">
                   {car.stock}
                 </span>
 
                 <a
                   href="tel:01022213110"
-                  className="rounded-xl bg-yellow-400 px-5 py-3 font-bold text-black transition hover:scale-105"
+                  className="rounded-xl bg-sky-400 px-5 py-3 font-bold text-black transition hover:scale-105"
                 >
                   상담하기
                 </a>

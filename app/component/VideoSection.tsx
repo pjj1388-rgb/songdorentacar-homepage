@@ -43,7 +43,7 @@ function VideoCard({
   const [playing, setPlaying] = useState(false);
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#181818]">
+    <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#0c2a4d]">
       <div className="relative aspect-[9/16] overflow-hidden bg-black">
         {playing ? (
           <iframe
@@ -84,7 +84,7 @@ function VideoCard({
           href={`https://www.youtube.com/shorts/${id}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-2 inline-block text-sm text-gray-400 hover:text-yellow-400"
+          className="mt-2 inline-block text-sm text-gray-400 hover:text-sky-400"
         >
           유튜브에서 보기
         </a>
@@ -104,7 +104,7 @@ export default function VideoSection() {
       <div className="mx-auto max-w-5xl px-5">
 
         <div className="mb-8 text-center">
-          <p className="text-sm font-semibold tracking-[5px] text-yellow-400">
+          <p className="text-sm font-semibold tracking-[5px] text-sky-400">
             REAL SERVICE VIDEO
           </p>
 
@@ -169,7 +169,7 @@ export default function VideoSection() {
                   href={video.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-[78%] shrink-0 snap-center overflow-hidden rounded-2xl border border-white/10 bg-[#181818] md:w-full"
+                  className="w-[78%] shrink-0 snap-center overflow-hidden rounded-2xl border border-white/10 bg-[#0c2a4d] md:w-full"
                 >
                   <div className="flex aspect-[9/16] flex-col items-center justify-center gap-5 bg-gradient-to-b from-[#123b29] to-black">
 

@@ -109,7 +109,7 @@ export default function VehicleSection() {
 
         <div className="mb-14 text-center">
 
-          <p className="font-semibold tracking-[5px] text-yellow-500">
+          <p className="font-semibold tracking-[5px] text-sky-500">
             PREMIUM FLEET
           </p>
 
@@ -147,7 +147,7 @@ export default function VehicleSection() {
                   className="object-cover object-center transition duration-500 group-hover:scale-105"
                 />
 
-                <div className="absolute left-4 top-4 rounded-full bg-yellow-400 px-4 py-1 text-xs font-bold text-black">
+                <div className="absolute left-4 top-4 rounded-full bg-sky-400 px-4 py-1 text-xs font-bold text-black">
                   {car.badge}
                 </div>
               </div>
@@ -169,13 +169,13 @@ export default function VehicleSection() {
 
                 <div className="mt-6 flex items-center justify-between">
 
-                  <span className="font-bold text-yellow-600">
+                  <span className="font-bold text-sky-600">
                     {car.stock}
                   </span>
 
                   <a
                     href="tel:01022213110"
-                    className="rounded-xl bg-yellow-400 px-5 py-3 font-bold text-black transition hover:scale-105 hover:bg-yellow-300"
+                    className="rounded-xl bg-sky-400 px-5 py-3 font-bold text-black transition hover:scale-105 hover:bg-sky-300"
                   >
                     상담하기
                   </a>

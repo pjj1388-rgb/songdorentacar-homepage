@@ -26,7 +26,7 @@ export default function StatisticsSection() {
     <section className="bg-gradient-to-b from-[#111111] to-black py-24">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-14">
-          <p className="text-yellow-400 tracking-[6px] text-sm font-semibold">
+          <p className="text-sky-400 tracking-[6px] text-sm font-semibold">
             OUR RECORD
           </p>
 
@@ -50,9 +50,9 @@ export default function StatisticsSection() {
                 duration: 0.6,
                 delay: index * 0.15,
               }}
-              className="rounded-3xl border border-white/10 bg-white/5 p-10 text-center backdrop-blur hover:border-yellow-400 hover:-translate-y-2 transition-all duration-300"
+              className="rounded-3xl border border-white/10 bg-white/5 p-10 text-center backdrop-blur hover:border-sky-400 hover:-translate-y-2 transition-all duration-300"
             >
-              <h3 className="text-5xl font-black text-yellow-400">
+              <h3 className="text-5xl font-black text-sky-400">
                 {item.number}
               </h3>
 

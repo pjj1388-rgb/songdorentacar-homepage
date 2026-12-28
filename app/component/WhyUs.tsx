@@ -30,7 +30,7 @@ export default function WhyUs() {
     ><FadeIn>
       <div className="max-w-7xl mx-auto px-6">
 
-        <p className="text-center text-yellow-400 tracking-[6px] text-sm font-semibold">
+        <p className="text-center text-sky-400 tracking-[6px] text-sm font-semibold">
           WHY HANSOL
         </p>
 
@@ -59,10 +59,10 @@ export default function WhyUs() {
                 transition-all
                 duration-500
                 hover:-translate-y-3
-                hover:border-yellow-400/40
+                hover:border-sky-400/40
                 hover:bg-white/10
                 hover:shadow-2xl
-                hover:shadow-yellow-500/20
+                hover:shadow-sky-500/20
               "
             >
               <div className="text-6xl transition duration-500 group-hover:scale-125">

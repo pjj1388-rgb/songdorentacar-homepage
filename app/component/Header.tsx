@@ -30,7 +30,7 @@ export default function Header() {
             한솔네트웍스
           </p>
 
-          <p className="mt-1 text-xl font-bold text-yellow-400 tracking-wide">
+          <p className="mt-1 text-xl font-bold text-sky-400 tracking-wide">
             인천지점
           </p>
         </a>
@@ -38,23 +38,23 @@ export default function Header() {
         {/* Menu */}
         <nav className="hidden lg:flex items-center gap-9 text-sm font-semibold text-white">
 
-          <a href="#" className="transition hover:text-yellow-400">
+          <a href="#" className="transition hover:text-sky-400">
             HOME
           </a>
 
-          <a href="#service" className="transition hover:text-yellow-400">
+          <a href="#service" className="transition hover:text-sky-400">
             서비스
           </a>
 
-          <a href="#vehicle" className="transition hover:text-yellow-400">
+          <a href="#vehicle" className="transition hover:text-sky-400">
             보유차량
           </a>
 
-          <a href="#accident" className="transition hover:text-yellow-400">
+          <a href="#accident" className="transition hover:text-sky-400">
             사고대차
           </a>
 
-          <a href="#contact" className="transition hover:text-yellow-400">
+          <a href="#contact" className="transition hover:text-sky-400">
             상담문의
           </a>
 
@@ -62,7 +62,7 @@ export default function Header() {
             href="https://map.naver.com/p/entry/place/1559855268"
             target="_blank"
             rel="noopener noreferrer"
-            className="transition hover:text-yellow-400"
+            className="transition hover:text-sky-400"
           >
             플레이스
           </a>
@@ -71,14 +71,14 @@ export default function Header() {
             href="https://m.blog.naver.com/songdorentacar"
             target="_blank"
             rel="noopener noreferrer"
-            className="transition hover:text-yellow-400"
+            className="transition hover:text-sky-400"
           >
             블로그
             <a
   href="https://www.daangn.com/kr/local-profile/so46fy4cm3qr/?referrer=share"
   target="_blank"
   rel="noopener noreferrer"
-  className="hover:text-yellow-400 transition"
+  className="hover:text-sky-400 transition"
 >
   🥕 당근마켓
 </a>
@@ -91,7 +91,7 @@ export default function Header() {
 
           <a
             href="tel:01022213110"
-            className="flex items-center gap-2 rounded-full border border-yellow-400 px-5 py-2 text-yellow-400 transition hover:bg-yellow-400 hover:text-black"
+            className="flex items-center gap-2 rounded-full border border-sky-400 px-5 py-2 text-sky-400 transition hover:bg-sky-400 hover:text-black"
           >
             <Phone size={18} />
             전화상담
@@ -99,7 +99,7 @@ export default function Header() {
 
           <a
             href="tel:01022213110"
-            className="rounded-full bg-yellow-400 px-6 py-2 font-bold text-black transition hover:scale-105"
+            className="rounded-full bg-sky-400 px-6 py-2 font-bold text-black transition hover:scale-105"
           >
             010-2221-3110
           </a>

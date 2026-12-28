@@ -5,16 +5,16 @@ export default function EmergencySection() {
     <section className="relative overflow-hidden bg-black py-24">
 
       {/* Gold Blur */}
-      <div className="absolute -left-24 top-0 h-72 w-72 rounded-full bg-yellow-400/10 blur-[120px]" />
-      <div className="absolute right-0 bottom-0 h-80 w-80 rounded-full bg-yellow-500/10 blur-[140px]" />
+      <div className="absolute -left-24 top-0 h-72 w-72 rounded-full bg-sky-400/10 blur-[120px]" />
+      <div className="absolute right-0 bottom-0 h-80 w-80 rounded-full bg-sky-500/10 blur-[140px]" />
 
       <div className="relative mx-auto max-w-6xl px-6">
 
-        <div className="rounded-[36px] border border-yellow-400/20 bg-gradient-to-r from-[#151515] to-[#1d1d1d] p-12 shadow-2xl">
+        <div className="rounded-[36px] border border-sky-400/20 bg-gradient-to-r from-[#0a2340] to-[#0e3057] p-12 shadow-2xl">
 
           <div className="text-center">
 
-            <div className="inline-flex h-20 w-20 items-center justify-center rounded-full bg-yellow-400 text-black">
+            <div className="inline-flex h-20 w-20 items-center justify-center rounded-full bg-sky-400 text-black">
               <ShieldCheck size={40} />
             </div>
 
@@ -38,7 +38,7 @@ export default function EmergencySection() {
 
             <a
               href="tel:01022213110"
-              className="flex items-center gap-2 rounded-full bg-yellow-400 px-9 py-4 font-bold text-black transition hover:scale-105"
+              className="flex items-center gap-2 rounded-full bg-sky-400 px-9 py-4 font-bold text-black transition hover:scale-105"
             >
               <Phone size={20} />
               010-2221-3110
@@ -48,7 +48,7 @@ export default function EmergencySection() {
               href="https://blog.naver.com/songdorentacar"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 rounded-full border border-yellow-400 px-9 py-4 font-bold text-yellow-400 transition hover:bg-yellow-400 hover:text-black"
+              className="flex items-center gap-2 rounded-full border border-sky-400 px-9 py-4 font-bold text-sky-400 transition hover:bg-sky-400 hover:text-black"
             >
               <BookOpen size={20} />
               네이버 블로그
