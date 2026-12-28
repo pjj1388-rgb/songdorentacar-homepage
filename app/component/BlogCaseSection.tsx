@@ -89,6 +89,11 @@ export default function BlogCaseSection() {
           </button>
         </div>
 
+        {tab === "accident" && (
+          <div className="mx-auto mt-8 max-w-sm overflow-hidden rounded-2xl border border-slate-200">
+            <video src="/accident-case.mp4" controls playsInline preload="metadata" className="w-full" />
+          </div>
+        )}
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           {cases.map((c) => (
             <a
