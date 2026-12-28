@@ -13,7 +13,7 @@ export default function MobileBar() {
     <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-slate-200 bg-white lg:hidden">
       <div className="grid grid-cols-4">
         {items.map(({ href, label, Icon, external }) => (
-          <a key={label} href={href} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="flex flex-col items-center justify-center gap-1 py-3 text-slate-700">
+          <a key={label} href={href} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})} className="flex flex-col items-center justify-center gap-1 py-3 text-slate-900">
             <Icon size={22} className="text-emerald-600" />
             <span className="text-xs font-bold">{label}</span>
           </a>
