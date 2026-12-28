@@ -7,17 +7,15 @@ export default function Hero() {
     <section className="bg-white pt-40 pb-16">
       <div className="mx-auto max-w-7xl px-6">
         <p className="text-base font-bold text-emerald-600">송도·인천 사고대차 24시간</p>
-        <h1 className="mt-4 text-5xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-7xl">
-          사고대차, 편한 차로
-          <br />
-          사고수리까지 <span className="text-emerald-600">한 번에</span>
+        <h1 className="mt-4 text-4xl font-extrabold leading-snug tracking-tight text-slate-900 md:text-6xl">
+          사고대차, 편한 차로<br />사고수리까지 <span className="text-emerald-600">한 번에</span>
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-600">
           렌트카 배차, 차량 수리, 차량 배달까지
           <br />
           추가금액 없이 <span className="font-bold text-emerald-600">무료</span>로 제공합니다.
         </p>
-        <div className="mt-10 flex flex-wrap gap-4">
+        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
           <a href="tel:01022213110" className="rounded-full bg-emerald-600 px-10 py-4 text-lg font-bold text-white shadow-lg shadow-emerald-600/30 transition hover:bg-emerald-500">
             렌트카 신청하기
           </a>
