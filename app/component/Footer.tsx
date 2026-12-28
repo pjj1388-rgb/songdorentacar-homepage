@@ -66,7 +66,7 @@ export default function Footer() {
               href="https://blog.naver.com/songdorentacar"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 text-gray-300 hover:text-emerald-500 transition"
+              className="flex items-center gap-3 text-white font-bold hover:text-emerald-400 transition"
             >
               <BookOpen size={18} />
               네이버 블로그
@@ -76,7 +76,7 @@ export default function Footer() {
               href="https://map.naver.com/p/entry/place/1559855268"
               target="_blank"
               rel="noopener noreferrer"
-              className="block text-gray-300 hover:text-emerald-500 transition"
+              className="block text-white font-bold hover:text-emerald-400 transition"
             >
               📍 네이버 플레이스
             </a>
@@ -85,7 +85,7 @@ export default function Footer() {
               href="https://www.daangn.com/kr/local-profile/so46fy4cm3qr/?referrer=share"
               target="_blank"
               rel="noopener noreferrer"
-              className="block text-gray-300 hover:text-emerald-500 transition"
+              className="block text-white font-bold hover:text-emerald-400 transition"
             >
               당근마켓
             </a>
