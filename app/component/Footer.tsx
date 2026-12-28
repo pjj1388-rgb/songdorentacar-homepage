@@ -18,7 +18,7 @@ export default function Footer() {
             </h2>
 
             <p className="mt-5 leading-8 text-gray-400">
-              인천사고대차 · 보험대차 · 단기렌트 전문
+              송도사고대차 · 인천사고대차 · 보험대차 · 단기렌트 전문
               <br />
               사고현장 출동부터 사고수리 지원,
               <br />
@@ -40,7 +40,9 @@ export default function Footer() {
             <div className="flex gap-3">
               <MapPin className="text-yellow-400" />
               <span className="text-gray-300">
-                인천 전 지역 출장 배차 및 회수
+                인천 연수구 송도동 112 상가 102호
+                <br />
+                송도·인천 전 지역 출장 배차 및 회수
                 <br />
                 연수구 · 남동구 · 미추홀구 · 서구
                 <br />
