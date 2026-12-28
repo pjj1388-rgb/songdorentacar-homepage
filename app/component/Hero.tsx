@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="bg-white pt-32 pb-16">
+    <section className="bg-white pt-40 pb-16">
       <div className="mx-auto max-w-7xl px-6">
         <p className="text-base font-bold text-emerald-600">송도·인천 사고대차 24시간</p>
         <h1 className="mt-4 text-5xl font-extrabold leading-tight tracking-tight text-slate-900 md:text-7xl">
