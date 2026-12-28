@@ -32,7 +32,7 @@ export default function ServiceSection() {
   return (
     <section
       id="service"
-      className="relative overflow-hidden bg-[#06182e] py-28"
+      className="relative overflow-hidden bg-white py-28"
     >
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-sky-500/5 to-transparent" />
 
@@ -49,11 +49,11 @@ export default function ServiceSection() {
             OUR SERVICE
           </p>
 
-          <h2 className="mt-5 text-5xl font-bold text-white">
+          <h2 className="mt-5 text-5xl font-bold text-slate-900">
             어떤 서비스가 필요하신가요?
           </h2>
 
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-gray-400">
+          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-600">
             사고대차와 단기렌트를 하나의 프리미엄 서비스로 제공합니다.
             <br />
             고객님의 상황에 맞는 서비스를 선택해보세요.
@@ -67,7 +67,7 @@ export default function ServiceSection() {
           <motion.div
             whileHover={{ y: -8 }}
             transition={{ duration: 0.3 }}
-            className="group rounded-xl border border-white/10 bg-[#0a2340] p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+            className="group rounded-xl border border-slate-200 bg-white p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
           >
 
             <div className="flex items-center gap-4">
@@ -81,21 +81,21 @@ export default function ServiceSection() {
                   ACCIDENT RENTAL
                 </p>
 
-                <h3 className="text-4xl font-bold text-white">
+                <h3 className="text-4xl font-bold text-slate-900">
                   사고대차
                 </h3>
               </div>
 
             </div>
 
-            <p className="mt-8 text-lg leading-8 text-gray-300">
+            <p className="mt-8 text-lg leading-8 text-slate-600">
               갑작스러운 사고에도 고객님의 이동이 멈추지 않도록
               사고 접수부터 차량 배차까지 친절하게 안내해드립니다.
             </p>
 
             <div className="mt-10 space-y-4">
 
-              <div className="flex items-center gap-3 text-white">
+              <div className="flex items-center gap-3 text-slate-900">
                 <Clock3
                   className="text-sky-400"
                   size={20}
@@ -103,14 +103,14 @@ export default function ServiceSection() {
                 24시간 상담
               </div>
 
-              <div className="flex items-center gap-3 text-white">
+              <div className="flex items-center gap-3 text-slate-900">
                 <MapPinned
                   className="text-sky-400"
                   size={20}
                 />
                 인천 전지역 빠른 배차
               </div>
-                            <div className="flex items-center gap-3 text-white">
+                            <div className="flex items-center gap-3 text-slate-900">
                 <CarFront
                   className="text-sky-400"
                   size={20}
@@ -136,7 +136,7 @@ export default function ServiceSection() {
           <motion.div
             whileHover={{ y: -8 }}
             transition={{ duration: 0.3 }}
-            className="group rounded-xl border border-white/10 bg-[#0a2340] p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+            className="group rounded-xl border border-slate-200 bg-white p-10 transition-all hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
           >
 
             <div className="flex items-center gap-4">
@@ -151,7 +151,7 @@ export default function ServiceSection() {
                   SHORT RENT
                 </p>
 
-                <h3 className="text-4xl font-bold text-white">
+                <h3 className="text-4xl font-bold text-slate-900">
                   단기렌트
                 </h3>
 
@@ -159,7 +159,7 @@ export default function ServiceSection() {
 
             </div>
 
-            <p className="mt-8 text-lg leading-8 text-gray-300">
+            <p className="mt-8 text-lg leading-8 text-slate-600">
               여행, 출장, 차량 정비 기간까지
               필요한 기간만큼 편리하게 이용하실 수 있도록
               신차급 차량을 준비했습니다.
@@ -167,7 +167,7 @@ export default function ServiceSection() {
 
             <div className="mt-10 space-y-4">
 
-              <div className="flex items-center gap-3 text-white">
+              <div className="flex items-center gap-3 text-slate-900">
                 <CarFront
                   className="text-sky-400"
                   size={20}
@@ -175,14 +175,14 @@ export default function ServiceSection() {
                 세단 · SUV · 승합차
               </div>
 
-              <div className="flex items-center gap-3 text-white">
+              <div className="flex items-center gap-3 text-slate-900">
                 <Clock3
                   className="text-sky-400"
                   size={20}
                 />
                 일렌트 · 주렌트 
               </div>
-                            <div className="flex items-center gap-3 text-white">
+                            <div className="flex items-center gap-3 text-slate-900">
                 <ShieldCheck
                   className="text-sky-400"
                   size={20}
@@ -195,7 +195,7 @@ export default function ServiceSection() {
             <button
               type="button"
               onClick={() => scrollToSection("vehicle")}
-              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full border border-white/30 bg-white/5 px-7 py-4 font-bold text-white transition duration-300 hover:bg-white hover:text-black active:scale-95"
+              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full border border-white/30 bg-white px-7 py-4 font-bold text-slate-900 transition duration-300 hover:bg-white hover:text-black active:scale-95"
             >
               차량 둘러보기
               <ArrowRight size={18} />

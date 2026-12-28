@@ -44,11 +44,11 @@ export default function AccidentProcess() {
           PREMIUM ACCIDENT SERVICE
         </p>
 
-        <h2 className="mt-5 text-center text-4xl font-bold text-white md:text-5xl">
+        <h2 className="mt-5 text-center text-4xl font-bold text-slate-900 md:text-5xl">
           사고대차 진행절차
         </h2>
 
-        <p className="mx-auto mt-6 mb-16 max-w-3xl text-center leading-8 text-gray-400">
+        <p className="mx-auto mt-6 mb-16 max-w-3xl text-center leading-8 text-slate-600">
           현장출동! 사고 접수부터 보험사 확인, 차량 배차,
           <br />
           수리 완료 후 전문 검수 및 차량 회수까지
@@ -66,9 +66,9 @@ export default function AccidentProcess() {
             return (
               <div
                 key={index}
-                className="group relative overflow-hidden rounded-xl border border-sky-500/20 bg-zinc-900 p-10 shadow-xl transition-all duration-300 hover:border-sky-400 hover:shadow-sky-500/20"
+                className="group relative overflow-hidden rounded-xl border border-sky-500/20 bg-white p-10 shadow-xl transition-all duration-300 hover:border-sky-400 hover:shadow-sky-500/20"
               >
-                <div className="absolute right-6 top-5 text-6xl font-bold text-white/5">
+                <div className="absolute right-6 top-5 text-6xl font-bold text-slate-900/5">
                   0{index + 1}
                 </div>
 
@@ -76,11 +76,11 @@ export default function AccidentProcess() {
                   <Icon size={36} className="text-black" />
                 </div>
 
-                <h3 className="mt-8 text-2xl font-bold text-white">
+                <h3 className="mt-8 text-2xl font-bold text-slate-900">
                   {step.title}
                 </h3>
 
-                <p className="mt-5 leading-8 text-gray-400">
+                <p className="mt-5 leading-8 text-slate-600">
                   {step.desc}
                 </p>
 
@@ -94,7 +94,7 @@ export default function AccidentProcess() {
                       📞 지금 전화하기
                     </a>
 
-                    <p className="mt-4 text-center text-sm leading-6 text-gray-400">
+                    <p className="mt-4 text-center text-sm leading-6 text-slate-600">
                       전화 한 통이면
                       <br />
                       24시간 신속하게 배차해드립니다.

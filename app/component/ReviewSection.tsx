@@ -25,11 +25,11 @@ export default function ReviewSection() {
             CUSTOMER REVIEW
           </span>
 
-          <h2 className="mt-4 text-5xl font-bold text-white">
+          <h2 className="mt-4 text-5xl font-bold text-slate-900">
             고객 후기
           </h2>
 
-          <p className="mt-4 text-gray-400">
+          <p className="mt-4 text-slate-600">
             실제 고객님들의 만족 후기입니다.
           </p>
         </div>
@@ -38,13 +38,13 @@ export default function ReviewSection() {
           {reviews.map((review, index) => (
             <div
               key={index}
-              className="rounded-xl border border-white/10 bg-white/5 p-8 backdrop-blur-xl transition-all duration-300 hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
+              className="rounded-xl border border-slate-200 bg-white p-8 backdrop-blur-xl transition-all duration-300 hover:border-sky-400/50 hover:shadow-2xl hover:shadow-sky-500/10"
             >
               <div className="text-2xl text-sky-400">
                 ★★★★★
               </div>
 
-              <p className="mt-6 leading-8 text-gray-300">
+              <p className="mt-6 leading-8 text-slate-600">
                 "{review.text}"
               </p>
 
@@ -54,11 +54,11 @@ export default function ReviewSection() {
                 </div>
 
                 <div>
-                  <div className="font-semibold text-white">
+                  <div className="font-semibold text-slate-900">
                     {review.name}
                   </div>
 
-                  <div className="text-sm text-gray-500">
+                  <div className="text-sm text-slate-500">
                     네이버 리뷰
                   </div>
                 </div>

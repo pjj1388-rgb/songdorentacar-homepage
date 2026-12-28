@@ -46,15 +46,15 @@ export default function BlogCaseSection() {
   const cases = tab === "accident" ? accidentCases : rentCases;
 
   return (
-    <section className="bg-[#06182e] py-24">
+    <section className="bg-white py-24">
       <div className="mx-auto max-w-7xl px-6">
         <p className="text-center text-sm font-bold tracking-wide text-sky-400">
           REAL CASES
         </p>
-        <h2 className="mt-4 text-center text-4xl font-bold text-white md:text-5xl">
+        <h2 className="mt-4 text-center text-4xl font-bold text-slate-900 md:text-5xl">
           블로그 실제 사례
         </h2>
-        <p className="mt-4 text-center text-gray-400">
+        <p className="mt-4 text-center text-slate-600">
           사고대차와 단기렌트, 실제 배차 사례를 나눠서 확인하세요.
         </p>
 
@@ -64,7 +64,7 @@ export default function BlogCaseSection() {
             className={`rounded-xl border p-6 text-left transition ${
               tab === "accident"
                 ? "border-sky-400 bg-sky-400 text-black"
-                : "border-white/10 bg-[#0a2340] text-white hover:border-sky-400/60"
+                : "border-slate-200 bg-white text-slate-900 hover:border-sky-400/60"
             }`}
           >
             <CarFront className="h-8 w-8" />
@@ -78,7 +78,7 @@ export default function BlogCaseSection() {
             className={`rounded-xl border p-6 text-left transition ${
               tab === "rent"
                 ? "border-sky-400 bg-sky-400 text-black"
-                : "border-white/10 bg-[#0a2340] text-white hover:border-sky-400/60"
+                : "border-slate-200 bg-white text-slate-900 hover:border-sky-400/60"
             }`}
           >
             <KeyRound className="h-8 w-8" />
@@ -96,20 +96,20 @@ export default function BlogCaseSection() {
               href={c.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group rounded-xl border border-white/10 bg-[#0a2340] p-7 transition hover:border-sky-400/60"
+              className="group rounded-xl border border-slate-200 bg-white p-7 transition hover:border-sky-400/60"
             >
               <div className="flex items-start justify-between gap-4">
-                <h3 className="text-xl font-bold text-white group-hover:text-sky-300">
+                <h3 className="text-xl font-bold text-slate-900 group-hover:text-sky-300">
                   {c.title}
                 </h3>
                 <ArrowUpRight className="h-6 w-6 shrink-0 text-sky-400" />
               </div>
-              <p className="mt-3 leading-7 text-gray-400">{c.desc}</p>
+              <p className="mt-3 leading-7 text-slate-600">{c.desc}</p>
             </a>
           ))}
         </div>
 
-        <p className="mt-10 text-center text-gray-400">
+        <p className="mt-10 text-center text-slate-600">
           더 많은 사례는 블로그에서 확인하세요.{" "}
           <a
             href={BLOG}
