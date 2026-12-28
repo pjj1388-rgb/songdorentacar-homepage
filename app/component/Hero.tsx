@@ -24,7 +24,7 @@ export default function Hero() {
           </a>
         </div>
         <div className="relative mt-14 h-[420px] overflow-hidden rounded-3xl">
-          <Image src="/송도야경.jpg" alt="송도 야경과 인천대교, 한솔네트웍스 송도사고대차 인천사고대차" fill priority className="object-cover" />
+          <Image src="/main-garage.webp" alt="송도 야경과 인천대교, 한솔네트웍스 송도사고대차 인천사고대차" fill priority className="object-cover" />
         </div>
         <div className="mt-12 grid grid-cols-2 gap-8 md:grid-cols-4">
           {[
