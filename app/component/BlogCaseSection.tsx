@@ -95,8 +95,12 @@ export default function BlogCaseSection() {
           </div>
         )}
         {tab === "accident" && (
-          <div className="mx-auto mt-8 max-w-sm overflow-hidden rounded-2xl border border-slate-200">
-            <video src="/accident-case.mp4" controls playsInline preload="metadata" className="w-full" />
+          <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            {["/accident-case.mp4", "/accident-case2.mp4", "/accident-case3.mp4"].map((src) => (
+              <div key={src} className="overflow-hidden rounded-2xl border border-slate-200">
+                <video src={src} controls playsInline preload="metadata" className="w-full" />
+              </div>
+            ))}
           </div>
         )}
         <div className="mt-8 grid gap-4 md:grid-cols-2">
