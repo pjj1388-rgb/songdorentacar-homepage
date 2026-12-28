@@ -17,7 +17,7 @@ export default function ReviewSection() {
   return (
     <section
       id="review"
-      className="bg-gradient-to-b from-[#101010] to-black py-28"
+      className="bg-slate-50 py-20"
     >
       <div className="mx-auto max-w-7xl px-6">
         <div className="text-center">
@@ -25,7 +25,7 @@ export default function ReviewSection() {
             CUSTOMER REVIEW
           </span>
 
-          <h2 className="mt-4 text-5xl font-bold text-slate-900">
+          <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
             고객 후기
           </h2>
 

@@ -32,7 +32,7 @@ export default function ServiceSection() {
   return (
     <section
       id="service"
-      className="relative overflow-hidden bg-white py-28"
+      className="relative overflow-hidden bg-white py-20"
     >
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-emerald-600/5 to-transparent" />
 
@@ -49,11 +49,11 @@ export default function ServiceSection() {
             OUR SERVICE
           </p>
 
-          <h2 className="mt-5 text-5xl font-bold text-slate-900">
+          <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
             어떤 서비스가 필요하신가요?
           </h2>
 
-          <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-600">
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
             사고대차와 단기렌트를 하나의 프리미엄 서비스로 제공합니다.
             <br />
             고객님의 상황에 맞는 서비스를 선택해보세요.
@@ -81,7 +81,7 @@ export default function ServiceSection() {
                   ACCIDENT RENTAL
                 </p>
 
-                <h3 className="text-4xl font-bold text-slate-900">
+                <h3 className="text-2xl font-bold text-slate-900">
                   사고대차
                 </h3>
               </div>
@@ -123,7 +123,7 @@ export default function ServiceSection() {
             <button
               type="button"
               onClick={() => scrollToSection("accident")}
-              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full bg-emerald-500 px-7 py-4 font-bold text-black transition duration-300 active:scale-95"
+              className="mt-10 inline-flex cursor-pointer items-center gap-3 rounded-full bg-emerald-600 px-7 py-4 font-bold text-white transition duration-300 active:scale-95"
             >
               사고대차 안내
               <ArrowRight size={18} />
@@ -151,7 +151,7 @@ export default function ServiceSection() {
                   SHORT RENT
                 </p>
 
-                <h3 className="text-4xl font-bold text-slate-900">
+                <h3 className="text-2xl font-bold text-slate-900">
                   단기렌트
                 </h3>
 

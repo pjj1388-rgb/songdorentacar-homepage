@@ -46,15 +46,15 @@ export default function BlogCaseSection() {
   const cases = tab === "accident" ? accidentCases : rentCases;
 
   return (
-    <section className="bg-white py-24">
+    <section className="bg-white py-20">
       <div className="mx-auto max-w-7xl px-6">
-        <p className="text-center text-sm font-bold tracking-wide text-emerald-500">
+        <p className="text-sm font-bold tracking-wide text-emerald-500">
           REAL CASES
         </p>
-        <h2 className="mt-4 text-center text-4xl font-bold text-slate-900 md:text-5xl">
+        <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
           블로그 실제 사례
         </h2>
-        <p className="mt-4 text-center text-slate-600">
+        <p className="mt-4 text-slate-600">
           사고대차와 단기렌트, 실제 배차 사례를 나눠서 확인하세요.
         </p>
 
@@ -109,7 +109,7 @@ export default function BlogCaseSection() {
           ))}
         </div>
 
-        <p className="mt-10 text-center text-slate-600">
+        <p className="mt-10 text-slate-600">
           더 많은 사례는 블로그에서 확인하세요.{" "}
           <a
             href={BLOG}

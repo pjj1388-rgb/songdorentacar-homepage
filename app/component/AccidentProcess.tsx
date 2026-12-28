@@ -34,21 +34,21 @@ export default function AccidentProcess() {
   return (
     <section
       id="accident"
-      className="relative overflow-hidden bg-black py-24 scroll-mt-28"
+      className="relative overflow-hidden bg-white py-20 scroll-mt-28"
     >
       {/* 배경 효과 */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#facc1515,transparent_55%)]" />
 
       <div className="relative mx-auto max-w-7xl px-6">
-        <p className="text-center text-sm font-bold tracking-wide uppercase text-emerald-500">
+        <p className="text-sm font-bold tracking-wide uppercase text-emerald-500">
           PREMIUM ACCIDENT SERVICE
         </p>
 
-        <h2 className="mt-5 text-center text-4xl font-bold text-slate-900 md:text-5xl">
+        <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
           사고대차 진행절차
         </h2>
 
-        <p className="mx-auto mt-6 mb-16 max-w-3xl text-center leading-8 text-slate-600">
+        <p className="mt-5 mb-12 max-w-3xl leading-8 text-slate-600">
           현장출동! 사고 접수부터 보험사 확인, 차량 배차,
           <br />
           수리 완료 후 전문 검수 및 차량 회수까지
@@ -89,12 +89,12 @@ export default function AccidentProcess() {
                   <>
                     <a
                       href="tel:01022213110"
-                      className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-emerald-500 px-5 py-4 text-lg font-bold text-black transition hover:bg-emerald-400"
+                      className="mt-6 inline-flex w-full items-center justify-center rounded-2xl bg-emerald-600 px-5 py-4 text-lg font-bold text-white transition hover:bg-emerald-400"
                     >
                       📞 지금 전화하기
                     </a>
 
-                    <p className="mt-4 text-center text-sm leading-6 text-slate-600">
+                    <p className="mt-4 text-sm leading-6 text-slate-600">
                       전화 한 통이면
                       <br />
                       24시간 신속하게 배차해드립니다.

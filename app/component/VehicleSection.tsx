@@ -103,7 +103,7 @@ export default function VehicleSection() {
   return (
     <section
       id="vehicle"
-      className="bg-gradient-to-b from-white to-gray-100 py-24"
+      className="bg-slate-50 py-20"
     >
       <div className="mx-auto max-w-7xl px-6">
 
@@ -113,7 +113,7 @@ export default function VehicleSection() {
             PREMIUM FLEET
           </p>
 
-          <h2 className="mt-4 text-5xl font-bold text-gray-900">
+          <h2 className="mt-3 text-4xl font-extrabold tracking-tight text-slate-900 md:text-5xl">
             인천 사고대차 · 단기렌트 보유 차량
           </h2>
 
@@ -175,7 +175,7 @@ export default function VehicleSection() {
 
                   <a
                     href="tel:01022213110"
-                    className="rounded-xl bg-emerald-500 px-5 py-3 font-bold text-black transition hover:bg-emerald-400"
+                    className="rounded-xl bg-emerald-600 px-5 py-3 font-bold text-white transition hover:bg-emerald-400"
                   >
                     상담하기
                   </a>
